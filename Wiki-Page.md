@@ -10,7 +10,7 @@ You will need to install the following (if not already installed)
 
 ### Installation
 To install, simply open the `terminal/command prompt` of your operating system and navigate to the directory where you wish to install the application, then execute the following statements:
-* `git clone https://github.com/muhammaddhamzaa/ember-portal`
+* `git clone https://github.com/muhammaddhamzaa/ember-portal.git`
 * `cd ember-portal`
 * `npm install`
 
